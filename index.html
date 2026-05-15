@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>for you ❤️</title>
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
+
+    <!-- ملف التنسيق -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <section class="song-section">
+        <h2>Our song</h2>
+        <p>Press play to listen to your favorite song.</p>
+        <audio controls>
+            <source src="WhatsApp Audio 2026-05-15 at 11.13.11 PM.mp3" type="audio/mpeg" />
+            متصفحك لا يدعم عنصر الصوت.
+        </audio>
+    </section>
+
+    <div class="shapes" aria-hidden="true"></div>
+
+    <div class="container">
+        <header>
+            <h1>For my love</h1>
+            <p class="subtitle">Every moment with you is the sweetest moment</p>
+        </header>
+
+        <p class="intro">
+            I created this page to tell you something from the heart —
+
+            Some of our memories and words of love for you.
+        </p>
+
+        <section class="memories">
+            <!-- صورة 1 -->
+            <article class="memory">
+                <img src="IMG_5931.JPG" alt="First date" />
+                <div class="memory-text">
+                    <h2>First date</h2>
+                    <p>
+                        I still remember your smile that day. From that moment I knew
+                        I wanted every adventure to be with you.
+                    </p>
+                </div>
+            </article>
+
+            <!-- صورة 2 -->
+            <article class="memory">
+                <img src="IMG_6424.JPG" alt="The day I confessed my love for coffee" />
+                <div class="memory-text">
+                    <h2>The day I confessed my love for coffee</h2>
+                    <p>
+                        I still remember that day when I told you how much I love coffee. From that moment I knew
+                        I wanted every moment to be shared with you.
+                    </p>
+                </div>
+            </article>
+
+            <!-- صورة 3 -->
+            <article class="memory">
+                <img src="Pasted image.png" alt="We are together" />
+                <div class="memory-text">
+                    <h2>Forever is not enough</h2>
+                    <p>
+                        I remember the day I confessed my love to you in every detail; I remember your facial expressions and my own embarrassment.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section class="closing">
+            <div class="big-heart"></div>
+            <p>I'm so glad you're in my life. Always yours.</p>
+            <footer>Made with love, just for you.</footer>
+        </section>
+    </div>
+
+    <script>
+        const shapesEl = document.querySelector(".shapes");
+
+        for (let i = 0; i < 12; i++) {
+            const el = document.createElement("div");
+            el.className = i % 2 === 0 ? "shape heart" : "shape circle";
+
+            if (el.classList.contains("circle")) {
+                const size = 30 + Math.random() * 50;
+                el.style.width = size + "px";
+                el.style.height = size + "px";
+            }
+
+            el.style.left = Math.random() * 100 + "%";
+            el.style.top = Math.random() * 100 + "%";
+            el.style.animationDelay = Math.random() * 10 + "s";
+            el.style.animationDuration = 14 + Math.random() * 10 + "s";
+
+            shapesEl.appendChild(el);
+        }
+    </script>
+</body>
+
+</html>
